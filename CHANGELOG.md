@@ -1,0 +1,31 @@
+# Changelog
+
+## v2026.12.20
+
+First public release.
+
+- 26.3 : added road-builder-1.5.0.jar
+- 26.3 : added power-lines-1.3.0.jar
+- 26.3 : added street-lights-1.0.0.jar
+- 26.3 : added blocky-vehicles-1.0.0.jar
+- 26.3 : added us-route-signs-1.7.0.jar
+- 26.3 : added lawnmower-1.0.0.jar
+- 26.3 : added wool-garage-1.0.0.jar
+- 26.3 : added bedrock-building-1.0.0.jar
+- 26.4 : added road-builder-1.5.0.jar
+- 26.4 : added power-lines-1.3.0.jar
+- 26.4 : added street-lights-1.0.0.jar
+- 26.4 : added blocky-vehicles-1.0.0.jar
+- 26.4 : added us-route-signs-1.7.0.jar
+- 26.4 : added lawnmower-1.0.0.jar
+- 26.4 : added wool-garage-1.0.0.jar
+- 26.4 : added bedrock-building-1.0.0.jar
+- optimized-26.3 : added road-builder-1.5.0.jar
+- optimized-26.3 : added power-lines-1.3.0+optimized.jar
+- optimized-26.3 : added street-lights-1.0.0+optimized.jar
+- optimized-26.3 : added blocky-vehicles-1.0.0+optimized.jar
+- optimized-26.3 : added us-route-signs-1.7.0.jar
+- optimized-26.3 : added lawnmower-1.0.0.jar
+- optimized-26.3 : added wool-garage-1.0.0.jar
+- optimized-26.3 : added bedrock-building-1.0.0.jar
+

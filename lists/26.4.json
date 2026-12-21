@@ -1,0 +1,61 @@
+{
+    "set":  "26.4",
+    "mods":  [
+                 {
+                     "name":  "Road-Builder",
+                     "file":  "road-builder-1.5.0.jar",
+                     "size":  474626,
+                     "sha256":  "216af82f46eca89a65d0ce7b939a36bfd18ae1eb1583b452fad1e4abb0fbbc58",
+                     "url":  "https://raw.githubusercontent.com/ar2796/lcdmods/main/mods/26.4/road-builder-1.5.0.jar"
+                 },
+                 {
+                     "name":  "Power-Lines",
+                     "file":  "power-lines-1.3.0.jar",
+                     "size":  75201,
+                     "sha256":  "98ba9f7b8e142c3aa1226963e22496e0125ca06d2ad54423547bed70040ef453",
+                     "url":  "https://raw.githubusercontent.com/ar2796/lcdmods/main/mods/26.4/power-lines-1.3.0.jar"
+                 },
+                 {
+                     "name":  "Street-Lights",
+                     "file":  "street-lights-1.0.0.jar",
+                     "size":  43820,
+                     "sha256":  "5285a12b003a86e23070fb74ef209c95ac701651bb2ee7819580906879ef2466",
+                     "url":  "https://raw.githubusercontent.com/ar2796/lcdmods/main/mods/26.4/street-lights-1.0.0.jar"
+                 },
+                 {
+                     "name":  "Blocky-Vehicles",
+                     "file":  "blocky-vehicles-1.0.0.jar",
+                     "size":  3968994,
+                     "sha256":  "57fe3a6172b037e780bbdeab83304009742641bf05ecf99f105d93cd3368f22c",
+                     "url":  "https://raw.githubusercontent.com/ar2796/lcdmods/main/mods/26.4/blocky-vehicles-1.0.0.jar"
+                 },
+                 {
+                     "name":  "US-Route-Signs",
+                     "file":  "us-route-signs-1.7.0.jar",
+                     "size":  286116,
+                     "sha256":  "33be6c312801b95f76b44070b63958ac5bc242d6a8f7d9b6d7e54c50bc19d0c4",
+                     "url":  "https://raw.githubusercontent.com/ar2796/lcdmods/main/mods/26.4/us-route-signs-1.7.0.jar"
+                 },
+                 {
+                     "name":  "Lawnmower",
+                     "file":  "lawnmower-1.0.0.jar",
+                     "size":  14261,
+                     "sha256":  "f7053393bbe2f463590852cbe15fa369b78176aa241ded409a64ad90da2ff42a",
+                     "url":  "https://raw.githubusercontent.com/ar2796/lcdmods/main/mods/26.4/lawnmower-1.0.0.jar"
+                 },
+                 {
+                     "name":  "Wool-Garage",
+                     "file":  "wool-garage-1.0.0.jar",
+                     "size":  104580,
+                     "sha256":  "3eb6a26539dc16cc0a6888f0b94243f5a78db78af27e5078498e5704668ab831",
+                     "url":  "https://raw.githubusercontent.com/ar2796/lcdmods/main/mods/26.4/wool-garage-1.0.0.jar"
+                 },
+                 {
+                     "name":  "Bedrock-Building",
+                     "file":  "bedrock-building-1.0.0.jar",
+                     "size":  12127,
+                     "sha256":  "e823df2c4afe492e6824eca0bdba6c0e305439e97b63ae0cdf3b9f9fe6d2db86",
+                     "url":  "https://raw.githubusercontent.com/ar2796/lcdmods/main/mods/26.4/bedrock-building-1.0.0.jar"
+                 }
+             ]
+}
