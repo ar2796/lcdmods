@@ -81,6 +81,15 @@
                      "size":  16242,
                      "sha256":  "8e9bbe75a76bfa5d7bb54bac6cf9db5db0c428feada2d81068404f9d134cdd7c",
                      "url":  "https://raw.githubusercontent.com/ar2796/lcdmods/main/mods/26.3/homes-1.0.0.jar"
+                 },
+                 {
+                     "name":  "Town-Money",
+                     "id":  "townmoney",
+                     "version":  "1.0.1",
+                     "file":  "town-money-1.0.1.jar",
+                     "size":  25658,
+                     "sha256":  "c9a5464abd6a157171610ddb9698136763795f31a0b87d4b6cb8f49dbd916dfd",
+                     "url":  "https://raw.githubusercontent.com/ar2796/lcdmods/main/mods/26.3/town-money-1.0.1.jar"
                  }
              ]
 }

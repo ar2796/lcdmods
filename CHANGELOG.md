@@ -1,5 +1,13 @@
 # Changelog
 
+## v2026.12.22-2
+
+New mod: Town Money. Dollars, a money panel, pay for playing, and a government bank.
+
+- 26.3 : added town-money-1.0.1.jar
+- 26.4 : added town-money-1.0.1.jar
+- optimized-26.3 : added town-money-1.0.1.jar
+
 ## v2026.12.22
 
 New mod: Homes. Type /home for a menu to set and teleport to up to 5 homes.
