@@ -32,7 +32,6 @@ You also need **Fabric Loader** and **Fabric API**.
 | **Wool Garage** | Glowing wool and carpet, and colorable garage doors. |
 | **Bedrock Building** | Bedrock-style building: hold to keep placing, and reach-around bridging. |
 | **Homes** | Type `/home` for a menu: set a home where you stand, click one to teleport to it. Up to 5 per player. Only the host needs it. |
-| **Town Money** | Dollars for your world: a side panel with your money and time played, pay for playing, `/pay`, `/balance`, and a government bank run with `/adminmoney`. Set the bank admin in `config/townmoney.properties` before they first join. Only the host needs it. |
 
 ## Checking a download
 
