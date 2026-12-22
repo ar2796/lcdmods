@@ -31,6 +31,7 @@ You also need **Fabric Loader** and **Fabric API**.
 | **Lawnmower** | A walk-behind lawnmower that cuts grass and ferns. |
 | **Wool Garage** | Glowing wool and carpet, and colorable garage doors. |
 | **Bedrock Building** | Bedrock-style building: hold to keep placing, and reach-around bridging. |
+| **Homes** | Type `/home` for a menu: set a home where you stand, click one to teleport to it. Up to 5 per player. Only the host needs it. |
 
 ## Checking a download
 

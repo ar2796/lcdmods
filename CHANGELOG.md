@@ -1,5 +1,13 @@
 # Changelog
 
+## v2026.12.22
+
+New mod: Homes. Type /home for a menu to set and teleport to up to 5 homes.
+
+- 26.3 : added homes-1.0.0.jar
+- 26.4 : added homes-1.0.0.jar
+- optimized-26.3 : added homes-1.0.0.jar
+
 ## v2026.12.20
 
 First public release.

@@ -3,6 +3,8 @@
     "mods":  [
                  {
                      "name":  "Road-Builder",
+                     "id":  "roadbuilder",
+                     "version":  "1.5.0",
                      "file":  "road-builder-1.5.0.jar",
                      "size":  473690,
                      "sha256":  "cf804ba19ef519ace33725142ce66403247eca06c0afaf598877d5ce90b52ff9",
@@ -10,6 +12,8 @@
                  },
                  {
                      "name":  "Power-Lines",
+                     "id":  "powerlines",
+                     "version":  "1.3.0",
                      "file":  "power-lines-1.3.0.jar",
                      "size":  75145,
                      "sha256":  "c207c6c605ccc5eba850c6cf9ace7aa7eaca0ee788b0f386206e64e74a3b8afb",
@@ -17,6 +21,8 @@
                  },
                  {
                      "name":  "Street-Lights",
+                     "id":  "streetlights",
+                     "version":  "1.0.0",
                      "file":  "street-lights-1.0.0.jar",
                      "size":  43831,
                      "sha256":  "f19786692d658bfc4265600508a0050b65a39a113713f50f44aae995b9ee9a1c",
@@ -24,6 +30,8 @@
                  },
                  {
                      "name":  "Blocky-Vehicles",
+                     "id":  "blockyvehicles",
+                     "version":  "1.0.0",
                      "file":  "blocky-vehicles-1.0.0.jar",
                      "size":  3968082,
                      "sha256":  "8cf0459196a9944e4607d5bccd67082c1ab8bb87972b9dcabbe5eb9cf4bbf911",
@@ -31,6 +39,8 @@
                  },
                  {
                      "name":  "US-Route-Signs",
+                     "id":  "usroute",
+                     "version":  "1.7.0",
                      "file":  "us-route-signs-1.7.0.jar",
                      "size":  286074,
                      "sha256":  "679190e3f8032cd6b9fd8c1919d3859467bb74f21aa72f9f12f94ebc004697b2",
@@ -38,6 +48,8 @@
                  },
                  {
                      "name":  "Lawnmower",
+                     "id":  "lawnmower",
+                     "version":  "1.0.0",
                      "file":  "lawnmower-1.0.0.jar",
                      "size":  13836,
                      "sha256":  "71f1671a67da4b46ff16684e18b244912c4e1fc87241e37ce3ae2fbfa7a50509",
@@ -45,6 +57,8 @@
                  },
                  {
                      "name":  "Wool-Garage",
+                     "id":  "woolgarage",
+                     "version":  "1.0.0",
                      "file":  "wool-garage-1.0.0.jar",
                      "size":  103379,
                      "sha256":  "ee4759cd5d407e770694b6bf6922870d9c4f06b4cb3e1bc5f2c75d3a32485571",
@@ -52,10 +66,21 @@
                  },
                  {
                      "name":  "Bedrock-Building",
+                     "id":  "bedrockbuilding",
+                     "version":  "1.0.0",
                      "file":  "bedrock-building-1.0.0.jar",
                      "size":  12127,
                      "sha256":  "dc680424514e34df3f435843faa132cab55d5a675f219b527c95885b489e9ac5",
                      "url":  "https://raw.githubusercontent.com/ar2796/lcdmods/main/mods/26.3/bedrock-building-1.0.0.jar"
+                 },
+                 {
+                     "name":  "Homes",
+                     "id":  "homes",
+                     "version":  "1.0.0",
+                     "file":  "homes-1.0.0.jar",
+                     "size":  16242,
+                     "sha256":  "8e9bbe75a76bfa5d7bb54bac6cf9db5db0c428feada2d81068404f9d134cdd7c",
+                     "url":  "https://raw.githubusercontent.com/ar2796/lcdmods/main/mods/26.3/homes-1.0.0.jar"
                  }
              ]
 }
