@@ -1,5 +1,13 @@
 # Changelog
 
+## v2026.12.22-4
+
+Town Money 2.0.0: now with cash registers, stores and real-life prices. Everyone who joins needs it.
+
+- 26.3 : added town-money-2.0.0.jar
+- 26.4 : added town-money-2.0.0.jar
+- optimized-26.3 : added town-money-2.0.0.jar
+
 ## v2026.12.22-3
 
 Town Money is off the list for now. A bigger version is coming.
