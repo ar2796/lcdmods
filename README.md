@@ -32,7 +32,7 @@ You also need **Fabric Loader** and **Fabric API**.
 | **Wool Garage** | Glowing wool and carpet, and colorable garage doors. |
 | **Bedrock Building** | Bedrock-style building: hold to keep placing, and reach-around bridging. |
 | **Homes** | Type `/home` for a menu: set a home where you stand, click one to teleport to it. Up to 5 per player. Only the host needs it. |
-| **Town Money** | Dollars and stores for your world: a side panel with your money and time played, pay for playing, `/pay`, `/balance`, a government bank run with `/adminmoney`, and cash registers with real-life prices. Set the bank admin in `config/townmoney.properties` before they first join, and your stores in `config/townmoney-stores.txt`. Everyone who joins needs it. |
+| **Town Money** | Dollars and stores for your world: a side panel with your money and time played, pay for playing, `/pay`, `/balance` (or `/bal`, for anyone), `/sell`, a government bank run with `/adminmoney`, and cash registers with real-life prices. Players agree to a fair play promise the first time they join, items taken from creative mode can't be sold, and the bank admin can give a 1 day ban for trying. Set the bank admin in `config/townmoney.properties` before they first join, and your stores in `config/townmoney-stores.txt`. Everyone who joins needs it. |
 
 ## Checking a download
 

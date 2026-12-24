@@ -1,5 +1,13 @@
 # Changelog
 
+## v2026.12.23
+
+Town Money 2.2.0: /sell, /bal and checking anyone's balance, a fair play promise when you first join, and 1 day bans for selling creative items. Emeralds, diamonds, gold and netherite can't be sold.
+
+- 26.3 : updated town-money-2.0.0.jar -> town-money-2.2.0.jar
+- 26.4 : updated town-money-2.0.0.jar -> town-money-2.2.0.jar
+- optimized-26.3 : updated town-money-2.0.0.jar -> town-money-2.2.0.jar
+
 ## v2026.12.22-4
 
 Town Money 2.0.0: now with cash registers, stores and real-life prices. Everyone who joins needs it.
